@@ -23,11 +23,16 @@ elif [[ $1 =~ ^[0-9]*$ ]]; then
 	echo "User provided $1 as the argument"
 fi
 
-num_cpu = $(grep -c processor /proc/cpuinfo | wc)
+num_cpu=$(grep -c processor /proc/cpuinfo)
 echo $num_cpu
-if [ $1 -gt $num_cpu ]; then
+
+num_pro=$(nproc --all)
+echo $num_pro
+
+if [[ $1 > $num_cpu ]]; then
 	echo "ERROR"
 	exit 1
 else
 	echo "OK"
 	exit 1
+fi
