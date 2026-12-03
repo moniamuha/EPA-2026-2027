@@ -37,8 +37,7 @@ elif [ "$1" -lt "$ct" ]; then
 	echo "$1 is less than $ct" >>output.txt
 	echo "The maximum number of processes NOT exceeded" >>output.txt
 else
-
-	echo "COunting the number of processes running..." >>output.txt
+	echo "Counting the number of processes running..." >>output.txt
 	echo "There is $ct processes currently running" >>output.txt
 	echo "$1 is equal to $ct" >>output.txt
 	echo "The maximum number of processes NOT exceeded" >>output.txt

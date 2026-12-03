@@ -48,3 +48,20 @@ Counting the number of processes running...
 There is 121 processes currently running
 67 is less than 121
 The maximum number of processes NOT exceeded
+Current timestamp: 2026-10-19_10-43-46
+Number of parameters is: 1
+User passed 122 into the script
+There is 119 processes currently running 
+122 is greater than 119
+Maximum number of processes exceeded
+Current timestamp: 2026-10-19_10-43-50
+Input invalid. Please enter a number of 1 or greater
+Current timestamp: 2026-10-19_10-43-55
+Input invalid. Please enter a number of 1 or greater
+Current timestamp: 2026-10-19_10-46-07
+Number of parameters is: 1
+User passed 66 into the script
+Counting the number of processes running...
+There is 121 processes currently running
+66 is less than 121
+The maximum number of processes NOT exceeded

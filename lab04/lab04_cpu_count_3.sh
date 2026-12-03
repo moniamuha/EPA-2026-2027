@@ -2,6 +2,11 @@
 
 #script that adds 2 commands of choice & explains what they do + how they improved logic of program
 
+#the 2 commands are:
+#
+#AND
+#
+
 noargFun() {
 	if [ $# != 1 ]; then
         	echo "Usage: $0 [MAX_NR_OF_CORES]"
@@ -17,6 +22,10 @@ noargFun() {
 nrofprocFun() {
 	num_cpu=$(grep -c processor /proc/cpuinfo)
 	echo "The result of command: 'grep -c processor /proc/cpuinfo' is $num_cpu"
+	
+	#extra command 1:
+	 =$(man -k grep)
+	echo "$"
 
 	num_proc=$(nproc --all)
 	echo "The result of command: 'nproc --all' is $num_proc"

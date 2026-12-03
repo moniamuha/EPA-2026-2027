@@ -27,6 +27,9 @@ if [ "$1" -gt "$ct" ]; then
 	echo "There is $ct processes currently running "
 	echo "$1 is greater than $ct"
 	echo "Maximum number of processes exceeded"
+elif [ "$1" = "$ct" ]; then
+	echo "$1 is equal to $ct"
+	echo "Maximum number of processes NOT exceeded"
 else
 	echo "Counting the number of processes running..."
 	echo "There is $ct processes currently running"
