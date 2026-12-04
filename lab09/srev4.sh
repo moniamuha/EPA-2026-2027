@@ -9,15 +9,7 @@
 url="https://unreliablebanking.cloudroom.io/getbalance"
 while true; do
  sleep 3
-# echo "Testing url:" $url
-# echo "Testing test1:" $test1
-# echo "Testing retry:" $retry
-# echo "testing connect:" $connect
-# echo "testing curlconnectretry" $curlconnectretry
- echo "curl --retry 3 --connect-timeout 3 $url"
- test1="$(curl $url)"
- retry="$(curl --retry 3 $url)"
- connect="$(curl --connect-timeout 3 $url)"
+ echo "testing curlconnectretry" $curlconnectretry
  curlconnectretry="$(curl --retry 3 --connect-timeout 3 $url)"
 done
 
